@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-switcher-maintenance
-description: Maintain SigmaOS-theme-switcher (system): SigmaOS integration for Theme switcher: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-theme-switcher (system): SigmaOS integration for Theme switcher: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-theme-switcher Maintenance & Parity Skill
